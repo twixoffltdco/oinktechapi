@@ -5,13 +5,13 @@
   "longitude": 44.002,
   "timezone": "Europe/Moscow",
   "current": {
-    "temperature": -3.9,
-    "feels_like": -9.0,
-    "humidity": 90,
+    "temperature": -3.1,
+    "feels_like": -8.2,
+    "humidity": 91,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1016.0,
-    "wind_speed_ms": 4.4,
-    "wind_direction_deg": 217,
+    "pressure_hpa": 1014.0,
+    "wind_speed_ms": 4.5,
+    "wind_direction_deg": 220,
     "wind_direction_text": "ЮЗ",
     "weather_code": 3,
     "description": "Пасмурно"
@@ -19,49 +19,49 @@
   "hourly": [
     {
       "time": "2026-12-18T00:00",
-      "temp": -4.4,
+      "temp": -4.3,
       "precip_prob": 5,
       "weather_code": 3
     },
     {
       "time": "2026-12-18T01:00",
-      "temp": -4.1,
+      "temp": -4.0,
       "precip_prob": 8,
       "weather_code": 3
     },
     {
       "time": "2026-12-18T02:00",
-      "temp": -3.8,
+      "temp": -3.7,
       "precip_prob": 15,
       "weather_code": 3
     },
     {
       "time": "2026-12-18T03:00",
-      "temp": -3.7,
+      "temp": -3.6,
       "precip_prob": 3,
       "weather_code": 3
     },
     {
       "time": "2026-12-18T04:00",
-      "temp": -3.5,
+      "temp": -3.4,
       "precip_prob": 13,
       "weather_code": 3
     },
     {
       "time": "2026-12-18T05:00",
-      "temp": -3.2,
+      "temp": -3.1,
       "precip_prob": 8,
       "weather_code": 77
     },
     {
       "time": "2026-12-18T06:00",
-      "temp": -2.9,
+      "temp": -2.8,
       "precip_prob": 3,
-      "weather_code": 71
+      "weather_code": 3
     },
     {
       "time": "2026-12-18T07:00",
-      "temp": -2.5,
+      "temp": -2.4,
       "precip_prob": 5,
       "weather_code": 3
     },
@@ -81,41 +81,41 @@
       "time": "2026-12-18T10:00",
       "temp": -1.4,
       "precip_prob": 8,
-      "weather_code": 77
+      "weather_code": 3
     },
     {
       "time": "2026-12-18T11:00",
-      "temp": -0.9,
+      "temp": -1.0,
       "precip_prob": 55,
       "weather_code": 77
     },
     {
       "time": "2026-12-18T12:00",
-      "temp": -0.4,
+      "temp": -0.7,
       "precip_prob": 75,
-      "weather_code": 77
+      "weather_code": 71
     },
     {
       "time": "2026-12-18T13:00",
-      "temp": -0.1,
+      "temp": -0.3,
       "precip_prob": 80,
       "weather_code": 71
     },
     {
       "time": "2026-12-18T14:00",
-      "temp": -0.0,
+      "temp": -0.1,
       "precip_prob": 85,
       "weather_code": 71
     },
     {
       "time": "2026-12-18T15:00",
-      "temp": 0.2,
+      "temp": -0.0,
       "precip_prob": 93,
       "weather_code": 71
     },
     {
       "time": "2026-12-18T16:00",
-      "temp": 0.3,
+      "temp": 0.1,
       "precip_prob": 85,
       "weather_code": 71
     },
@@ -135,7 +135,7 @@
       "time": "2026-12-18T19:00",
       "temp": 0.3,
       "precip_prob": 28,
-      "weather_code": 77
+      "weather_code": 3
     },
     {
       "time": "2026-12-18T20:00",
@@ -166,18 +166,18 @@
     {
       "date": "2026-12-18",
       "temp_max": 0.3,
-      "temp_min": -4.4,
-      "precipitation_mm": 1.9,
-      "wind_max_ms": 4.6,
+      "temp_min": -4.3,
+      "precipitation_mm": 1.7,
+      "wind_max_ms": 4.5,
       "weather_code": 77,
       "description": "Снежная крупа"
     },
     {
       "date": "2026-12-19",
-      "temp_max": -0.0,
+      "temp_max": 0.2,
       "temp_min": -5.1,
       "precipitation_mm": 0.3,
-      "wind_max_ms": 3.3,
+      "wind_max_ms": 3.2,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
@@ -201,10 +201,10 @@
     },
     {
       "date": "2026-12-22",
-      "temp_max": 1.0,
-      "temp_min": -4.2,
-      "precipitation_mm": 0.1,
-      "wind_max_ms": 3.6,
+      "temp_max": 1.3,
+      "temp_min": -4.4,
+      "precipitation_mm": 0.3,
+      "wind_max_ms": 3.7,
       "weather_code": 61,
       "description": "Небольшой дождь"
     },
@@ -227,5 +227,5 @@
       "description": "Пасмурно"
     }
   ],
-  "fetched_at": "2026-12-17T22:50:27.155180+00:00"
+  "fetched_at": "2026-12-18T02:24:38.856288+00:00"
 }
