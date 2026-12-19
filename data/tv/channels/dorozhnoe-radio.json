@@ -1,38 +1,30 @@
 {
-  "updated_at": "2026-12-14T00:30:56.162913Z",
-  "date": "2026-12-14",
+  "updated_at": "2026-12-19T11:29:29.672828Z",
+  "date": "2026-12-19",
   "id": "dorozhnoe-radio",
   "name": "dorozhnoe-radio",
   "programs": [
     {
-      "title": "Дорожная хроника",
-      "start": "05:00",
+      "title": "Погода",
+      "start": "03:15",
+      "end": "04:15",
+      "description": "ПОГОДА (В РЕК. БЛОКЕ)",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Погода",
+      "start": "04:15",
       "end": "05:15",
-      "description": "",
+      "description": "ПОГОДА (В РЕК. БЛОКЕ)",
       "genre": "",
       "source": "xmltv"
     },
     {
       "title": "Погода",
       "start": "05:15",
-      "end": "05:30",
-      "description": "ПОГОДА (В РЕК. БЛОКЕ)",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Новости",
-      "start": "05:30",
-      "end": "06:00",
-      "description": "Новости в эфире телеканала",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Дорожная хроника",
-      "start": "06:00",
       "end": "06:15",
-      "description": "",
+      "description": "ПОГОДА (В РЕК. БЛОКЕ)",
       "genre": "",
       "source": "xmltv"
     },
@@ -45,42 +37,10 @@
       "source": "xmltv"
     },
     {
-      "title": "Новости",
-      "start": "06:30",
-      "end": "07:00",
-      "description": "Новости в эфире телеканала",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Дорожная хроника",
-      "start": "07:00",
-      "end": "07:15",
-      "description": "",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
       "title": "Погода",
       "start": "07:15",
       "end": "08:15",
       "description": "ПОГОДА (В РЕК. БЛОКЕ)",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Новости",
-      "start": "07:30",
-      "end": "08:00",
-      "description": "Новости в эфире телеканала",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Дорожная хроника",
-      "start": "08:00",
-      "end": "08:15",
-      "description": "",
       "genre": "",
       "source": "xmltv"
     },
@@ -111,8 +71,16 @@
     {
       "title": "Новости",
       "start": "10:30",
-      "end": "12:30",
+      "end": "11:00",
       "description": "Новости в эфире телеканала",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "То время",
+      "start": "11:00",
+      "end": "12:30",
+      "description": "",
       "genre": "",
       "source": "xmltv"
     },
@@ -191,7 +159,7 @@
     {
       "title": "Новости",
       "start": "18:30",
-      "end": "19:00",
+      "end": "19:15",
       "description": "Новости в эфире телеканала",
       "genre": "",
       "source": "xmltv"
@@ -215,11 +183,11 @@
     {
       "title": "по заявкам",
       "start": "20:00",
-      "end": "02:30",
+      "end": "03:15",
       "description": "",
       "genre": "",
       "source": "xmltv"
     }
   ],
-  "programs_count": 27
+  "programs_count": 23
 }
