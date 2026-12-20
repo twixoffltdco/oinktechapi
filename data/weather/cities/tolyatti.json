@@ -5,16 +5,16 @@
   "longitude": 49.4218,
   "timezone": "Europe/Samara",
   "current": {
-    "temperature": -7.4,
-    "feels_like": -11.3,
-    "humidity": 79,
+    "temperature": -10.2,
+    "feels_like": -14.3,
+    "humidity": 80,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1032.0,
+    "pressure_hpa": 1034.0,
     "wind_speed_ms": 1.2,
-    "wind_direction_deg": 66,
+    "wind_direction_deg": 76,
     "wind_direction_text": "ВСВ",
-    "weather_code": 1,
-    "description": "Преимущественно ясно"
+    "weather_code": 3,
+    "description": "Пасмурно"
   },
   "hourly": [
     {
@@ -115,7 +115,7 @@
     },
     {
       "time": "2026-12-20T16:00",
-      "temp": -6.3,
+      "temp": -6.2,
       "precip_prob": 0,
       "weather_code": 2
     },
@@ -127,46 +127,46 @@
     },
     {
       "time": "2026-12-20T18:00",
-      "temp": -8.1,
+      "temp": -8.0,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 0
     },
     {
       "time": "2026-12-20T19:00",
-      "temp": -8.7,
+      "temp": -7.8,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 0
     },
     {
       "time": "2026-12-20T20:00",
-      "temp": -9.7,
+      "temp": -8.6,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-20T21:00",
-      "temp": -10.5,
+      "temp": -9.3,
       "precip_prob": 0,
-      "weather_code": 0
+      "weather_code": 1
     },
     {
       "time": "2026-12-20T22:00",
-      "temp": -11.1,
+      "temp": -10.1,
       "precip_prob": 0,
-      "weather_code": 0
+      "weather_code": 3
     },
     {
       "time": "2026-12-20T23:00",
-      "temp": -11.5,
+      "temp": -10.5,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 3
     }
   ],
   "forecast_7d": [
     {
       "date": "2026-12-20",
       "temp_max": -3.0,
-      "temp_min": -11.9,
+      "temp_min": -10.7,
       "precipitation_mm": 0.0,
       "wind_max_ms": 2.0,
       "weather_code": 3,
@@ -174,46 +174,46 @@
     },
     {
       "date": "2026-12-21",
-      "temp_max": -9.0,
-      "temp_min": -12.9,
-      "precipitation_mm": 0.4,
-      "wind_max_ms": 3.3,
-      "weather_code": 71,
-      "description": "Небольшой снег"
-    },
-    {
-      "date": "2026-12-22",
-      "temp_max": -5.5,
-      "temp_min": -9.2,
-      "precipitation_mm": 1.0,
-      "wind_max_ms": 3.9,
-      "weather_code": 71,
-      "description": "Небольшой снег"
-    },
-    {
-      "date": "2026-12-23",
-      "temp_max": -4.4,
-      "temp_min": -6.4,
-      "precipitation_mm": 1.2,
-      "wind_max_ms": 3.8,
-      "weather_code": 66,
-      "description": "Неизвестно"
-    },
-    {
-      "date": "2026-12-24",
-      "temp_max": -6.4,
-      "temp_min": -10.1,
+      "temp_max": -8.9,
+      "temp_min": -11.8,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 2.7,
+      "wind_max_ms": 3.1,
       "weather_code": 3,
       "description": "Пасмурно"
     },
     {
-      "date": "2026-12-25",
-      "temp_max": -6.7,
-      "temp_min": -11.2,
+      "date": "2026-12-22",
+      "temp_max": -7.1,
+      "temp_min": -10.8,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 2.0,
+      "wind_max_ms": 3.9,
+      "weather_code": 3,
+      "description": "Пасмурно"
+    },
+    {
+      "date": "2026-12-23",
+      "temp_max": -6.5,
+      "temp_min": -8.7,
+      "precipitation_mm": 0.1,
+      "wind_max_ms": 3.7,
+      "weather_code": 71,
+      "description": "Небольшой снег"
+    },
+    {
+      "date": "2026-12-24",
+      "temp_max": -8.7,
+      "temp_min": -11.0,
+      "precipitation_mm": 0.0,
+      "wind_max_ms": 2.7,
+      "weather_code": 1,
+      "description": "Преимущественно ясно"
+    },
+    {
+      "date": "2026-12-25",
+      "temp_max": -6.9,
+      "temp_min": -10.8,
+      "precipitation_mm": 0.0,
+      "wind_max_ms": 2.2,
       "weather_code": 3,
       "description": "Пасмурно"
     },
@@ -227,5 +227,5 @@
       "description": "Пасмурно"
     }
   ],
-  "fetched_at": "2026-12-20T13:26:06.648586+00:00"
+  "fetched_at": "2026-12-20T18:29:33.220350+00:00"
 }
