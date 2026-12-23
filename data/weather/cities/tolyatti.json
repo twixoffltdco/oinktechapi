@@ -5,16 +5,16 @@
   "longitude": 49.4218,
   "timezone": "Europe/Samara",
   "current": {
-    "temperature": -5.9,
-    "feels_like": -10.4,
-    "humidity": 74,
+    "temperature": -8.8,
+    "feels_like": -13.2,
+    "humidity": 67,
     "precipitation_mm": 0.0,
     "pressure_hpa": 1043.0,
-    "wind_speed_ms": 2.3,
-    "wind_direction_deg": 195,
-    "wind_direction_text": "ЮЮЗ",
-    "weather_code": 2,
-    "description": "Переменная облачность"
+    "wind_speed_ms": 1.7,
+    "wind_direction_deg": 173,
+    "wind_direction_text": "Ю",
+    "weather_code": 0,
+    "description": "Ясно"
   },
   "hourly": [
     {
@@ -97,13 +97,13 @@
     },
     {
       "time": "2026-12-23T13:00",
-      "temp": -6.0,
+      "temp": -5.7,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2026-12-23T14:00",
-      "temp": -5.9,
+      "temp": -5.8,
       "precip_prob": 0,
       "weather_code": 2
     },
@@ -115,37 +115,37 @@
     },
     {
       "time": "2026-12-23T16:00",
-      "temp": -6.7,
+      "temp": -6.3,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 2
     },
     {
       "time": "2026-12-23T17:00",
-      "temp": -7.4,
+      "temp": -7.1,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 0
     },
     {
       "time": "2026-12-23T18:00",
-      "temp": -7.9,
+      "temp": -7.7,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-23T19:00",
-      "temp": -8.2,
+      "temp": -8.1,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 0
     },
     {
       "time": "2026-12-23T20:00",
-      "temp": -8.5,
+      "temp": -8.4,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 0
     },
     {
       "time": "2026-12-23T21:00",
-      "temp": -8.8,
+      "temp": -8.7,
       "precip_prob": 0,
       "weather_code": 0
     },
@@ -153,13 +153,13 @@
       "time": "2026-12-23T22:00",
       "temp": -9.1,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 0
     },
     {
       "time": "2026-12-23T23:00",
-      "temp": -9.4,
+      "temp": -9.3,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 0
     }
   ],
   "forecast_7d": [
@@ -174,26 +174,26 @@
     },
     {
       "date": "2026-12-24",
-      "temp_max": -8.8,
-      "temp_min": -12.0,
+      "temp_max": -8.5,
+      "temp_min": -12.2,
       "precipitation_mm": 0.0,
       "wind_max_ms": 2.1,
-      "weather_code": 3,
-      "description": "Пасмурно"
+      "weather_code": 2,
+      "description": "Переменная облачность"
     },
     {
       "date": "2026-12-25",
-      "temp_max": -6.2,
-      "temp_min": -10.8,
+      "temp_max": -6.3,
+      "temp_min": -11.0,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 1.9,
+      "wind_max_ms": 2.0,
       "weather_code": 3,
       "description": "Пасмурно"
     },
     {
       "date": "2026-12-26",
-      "temp_max": -2.2,
-      "temp_min": -6.2,
+      "temp_max": -2.1,
+      "temp_min": -6.4,
       "precipitation_mm": 0.0,
       "wind_max_ms": 3.3,
       "weather_code": 3,
@@ -201,17 +201,17 @@
     },
     {
       "date": "2026-12-27",
-      "temp_max": -2.2,
-      "temp_min": -5.1,
+      "temp_max": -3.2,
+      "temp_min": -5.3,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 3.1,
+      "wind_max_ms": 3.2,
       "weather_code": 3,
       "description": "Пасмурно"
     },
     {
       "date": "2026-12-28",
       "temp_max": -4.9,
-      "temp_min": -6.8,
+      "temp_min": -6.4,
       "precipitation_mm": 0.7,
       "wind_max_ms": 4.1,
       "weather_code": 71,
@@ -227,5 +227,5 @@
       "description": "Небольшой снег"
     }
   ],
-  "fetched_at": "2026-12-23T10:13:47.353764+00:00"
+  "fetched_at": "2026-12-23T17:26:29.762952+00:00"
 }
