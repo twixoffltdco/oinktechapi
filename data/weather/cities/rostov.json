@@ -5,13 +5,13 @@
   "longitude": 39.7015,
   "timezone": "Europe/Moscow",
   "current": {
-    "temperature": 2.9,
-    "feels_like": -1.2,
-    "humidity": 85,
+    "temperature": 2.0,
+    "feels_like": -2.0,
+    "humidity": 91,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1027.0,
-    "wind_speed_ms": 3.8,
-    "wind_direction_deg": 93,
+    "pressure_hpa": 1025.0,
+    "wind_speed_ms": 3.7,
+    "wind_direction_deg": 85,
     "wind_direction_text": "В",
     "weather_code": 3,
     "description": "Пасмурно"
@@ -91,73 +91,73 @@
     },
     {
       "time": "2026-12-24T12:00",
-      "temp": 2.8,
-      "precip_prob": 0,
-      "weather_code": 3
-    },
-    {
-      "time": "2026-12-24T13:00",
       "temp": 3.0,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
+      "time": "2026-12-24T13:00",
+      "temp": 3.1,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
       "time": "2026-12-24T14:00",
-      "temp": 2.9,
+      "temp": 3.2,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-24T15:00",
-      "temp": 2.8,
+      "temp": 3.3,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-24T16:00",
-      "temp": 2.7,
+      "temp": 3.1,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-24T17:00",
-      "temp": 2.3,
+      "temp": 2.7,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-24T18:00",
-      "temp": 2.1,
+      "temp": 2.5,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-24T19:00",
-      "temp": 2.0,
+      "temp": 2.3,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-24T20:00",
-      "temp": 1.9,
+      "temp": 2.1,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-24T21:00",
-      "temp": 1.8,
+      "temp": 2.0,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-24T22:00",
-      "temp": 1.8,
+      "temp": 2.0,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-24T23:00",
-      "temp": 1.8,
+      "temp": 1.9,
       "precip_prob": 0,
       "weather_code": 3
     }
@@ -165,7 +165,7 @@
   "forecast_7d": [
     {
       "date": "2026-12-24",
-      "temp_max": 3.0,
+      "temp_max": 3.3,
       "temp_min": 1.5,
       "precipitation_mm": 0.0,
       "wind_max_ms": 3.9,
@@ -174,48 +174,48 @@
     },
     {
       "date": "2026-12-25",
-      "temp_max": 4.8,
-      "temp_min": 1.8,
+      "temp_max": 5.1,
+      "temp_min": 1.6,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 5.4,
+      "wind_max_ms": 5.0,
       "weather_code": 3,
       "description": "Пасмурно"
     },
     {
       "date": "2026-12-26",
-      "temp_max": 6.0,
+      "temp_max": 5.5,
       "temp_min": 2.8,
-      "precipitation_mm": 1.1,
-      "wind_max_ms": 2.9,
-      "weather_code": 61,
-      "description": "Небольшой дождь"
+      "precipitation_mm": 0.1,
+      "wind_max_ms": 3.4,
+      "weather_code": 3,
+      "description": "Пасмурно"
     },
     {
       "date": "2026-12-27",
       "temp_max": 2.8,
-      "temp_min": 1.4,
-      "precipitation_mm": 1.5,
-      "wind_max_ms": 2.9,
+      "temp_min": 0.8,
+      "precipitation_mm": 4.1,
+      "wind_max_ms": 2.8,
       "weather_code": 61,
       "description": "Небольшой дождь"
     },
     {
       "date": "2026-12-28",
-      "temp_max": 3.0,
-      "temp_min": 1.4,
+      "temp_max": 2.3,
+      "temp_min": 0.8,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 2.3,
+      "wind_max_ms": 2.4,
       "weather_code": 45,
       "description": "Туман"
     },
     {
       "date": "2026-12-29",
-      "temp_max": 4.7,
+      "temp_max": 3.8,
       "temp_min": 1.4,
-      "precipitation_mm": 1.6,
+      "precipitation_mm": 0.9,
       "wind_max_ms": 3.0,
-      "weather_code": 53,
-      "description": "Морось"
+      "weather_code": 51,
+      "description": "Лёгкая морось"
     },
     {
       "date": "2026-12-30",
@@ -227,5 +227,5 @@
       "description": "Лёгкая морось"
     }
   ],
-  "fetched_at": "2026-12-24T11:35:08.597705+00:00"
+  "fetched_at": "2026-12-24T18:49:46.986070+00:00"
 }
