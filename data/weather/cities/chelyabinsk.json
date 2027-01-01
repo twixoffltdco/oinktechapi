@@ -5,16 +5,16 @@
   "longitude": 61.4368,
   "timezone": "Asia/Yekaterinburg",
   "current": {
-    "temperature": -17.2,
-    "feels_like": -21.5,
-    "humidity": 77,
+    "temperature": -19.5,
+    "feels_like": -23.7,
+    "humidity": 90,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1040.0,
-    "wind_speed_ms": 0.9,
-    "wind_direction_deg": 131,
-    "wind_direction_text": "ЮВ",
-    "weather_code": 0,
-    "description": "Ясно"
+    "pressure_hpa": 1038.0,
+    "wind_speed_ms": 0.7,
+    "wind_direction_deg": 153,
+    "wind_direction_text": "ЮЮВ",
+    "weather_code": 1,
+    "description": "Преимущественно ясно"
   },
   "hourly": [
     {
@@ -103,43 +103,43 @@
     },
     {
       "time": "2027-01-01T14:00",
-      "temp": -17.3,
+      "temp": -16.7,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2027-01-01T15:00",
-      "temp": -16.9,
+      "temp": -16.4,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2027-01-01T16:00",
-      "temp": -17.2,
+      "temp": -16.7,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2027-01-01T17:00",
-      "temp": -18.0,
+      "temp": -17.5,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2027-01-01T18:00",
-      "temp": -18.6,
+      "temp": -18.0,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2027-01-01T19:00",
-      "temp": -18.8,
+      "temp": -18.2,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2027-01-01T20:00",
-      "temp": -19.0,
+      "temp": -18.7,
       "precip_prob": 0,
       "weather_code": 0
     },
@@ -151,21 +151,21 @@
     },
     {
       "time": "2027-01-01T22:00",
-      "temp": -19.3,
+      "temp": -19.2,
       "precip_prob": 0,
-      "weather_code": 0
+      "weather_code": 1
     },
     {
       "time": "2027-01-01T23:00",
       "temp": -19.4,
       "precip_prob": 0,
-      "weather_code": 0
+      "weather_code": 1
     }
   ],
   "forecast_7d": [
     {
       "date": "2027-01-01",
-      "temp_max": -16.9,
+      "temp_max": -16.4,
       "temp_min": -21.5,
       "precipitation_mm": 0.0,
       "wind_max_ms": 1.3,
@@ -174,12 +174,12 @@
     },
     {
       "date": "2027-01-02",
-      "temp_max": -15.8,
+      "temp_max": -16.0,
       "temp_min": -20.5,
       "precipitation_mm": 0.0,
       "wind_max_ms": 0.9,
-      "weather_code": 0,
-      "description": "Ясно"
+      "weather_code": 2,
+      "description": "Переменная облачность"
     },
     {
       "date": "2027-01-03",
@@ -227,5 +227,5 @@
       "description": "Туман"
     }
   ],
-  "fetched_at": "2027-01-01T11:13:56.990313+00:00"
+  "fetched_at": "2027-01-01T18:55:00.956053+00:00"
 }
