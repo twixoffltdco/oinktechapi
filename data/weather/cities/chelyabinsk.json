@@ -5,16 +5,16 @@
   "longitude": 61.4368,
   "timezone": "Asia/Yekaterinburg",
   "current": {
-    "temperature": -21.8,
-    "feels_like": -26.0,
-    "humidity": 97,
+    "temperature": -20.3,
+    "feels_like": -24.6,
+    "humidity": 78,
     "precipitation_mm": 0.0,
     "pressure_hpa": 1038.0,
-    "wind_speed_ms": 0.6,
-    "wind_direction_deg": 51,
-    "wind_direction_text": "СВ",
-    "weather_code": 2,
-    "description": "Переменная облачность"
+    "wind_speed_ms": 0.8,
+    "wind_direction_deg": 320,
+    "wind_direction_text": "СЗ",
+    "weather_code": 0,
+    "description": "Ясно"
   },
   "hourly": [
     {
@@ -31,133 +31,133 @@
     },
     {
       "time": "2027-01-02T02:00",
-      "temp": -21.7,
+      "temp": -22.4,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T03:00",
-      "temp": -21.8,
+      "temp": -22.3,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T04:00",
-      "temp": -21.8,
+      "temp": -22.5,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T05:00",
-      "temp": -21.8,
+      "temp": -22.6,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T06:00",
-      "temp": -21.7,
+      "temp": -22.4,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T07:00",
-      "temp": -21.6,
+      "temp": -22.3,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T08:00",
-      "temp": -21.5,
+      "temp": -23.1,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T09:00",
-      "temp": -21.5,
+      "temp": -23.0,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T10:00",
-      "temp": -21.4,
+      "temp": -23.0,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T11:00",
-      "temp": -21.0,
+      "temp": -22.4,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T12:00",
-      "temp": -19.9,
+      "temp": -21.3,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2027-01-02T13:00",
-      "temp": -18.3,
+      "temp": -19.9,
       "precip_prob": 0,
-      "weather_code": 2
+      "weather_code": 0
     },
     {
       "time": "2027-01-02T14:00",
-      "temp": -17.2,
+      "temp": -18.8,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2027-01-02T15:00",
-      "temp": -16.7,
+      "temp": -18.1,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2027-01-02T16:00",
-      "temp": -16.9,
+      "temp": -18.1,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2027-01-02T17:00",
-      "temp": -17.5,
-      "precip_prob": 0,
-      "weather_code": 0
-    },
-    {
-      "time": "2027-01-02T18:00",
-      "temp": -18.4,
-      "precip_prob": 0,
-      "weather_code": 0
-    },
-    {
-      "time": "2027-01-02T19:00",
       "temp": -18.9,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
-      "time": "2027-01-02T20:00",
-      "temp": -19.3,
+      "time": "2027-01-02T18:00",
+      "temp": -19.5,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
-      "time": "2027-01-02T21:00",
-      "temp": -19.7,
-      "precip_prob": 0,
-      "weather_code": 0
-    },
-    {
-      "time": "2027-01-02T22:00",
+      "time": "2027-01-02T19:00",
       "temp": -20.1,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
-      "time": "2027-01-02T23:00",
+      "time": "2027-01-02T20:00",
       "temp": -20.5,
+      "precip_prob": 0,
+      "weather_code": 0
+    },
+    {
+      "time": "2027-01-02T21:00",
+      "temp": -21.1,
+      "precip_prob": 0,
+      "weather_code": 0
+    },
+    {
+      "time": "2027-01-02T22:00",
+      "temp": -21.7,
+      "precip_prob": 0,
+      "weather_code": 0
+    },
+    {
+      "time": "2027-01-02T23:00",
+      "temp": -22.2,
       "precip_prob": 0,
       "weather_code": 0
     }
@@ -165,8 +165,8 @@
   "forecast_7d": [
     {
       "date": "2027-01-02",
-      "temp_max": -16.7,
-      "temp_min": -21.8,
+      "temp_max": -18.0,
+      "temp_min": -23.1,
       "precipitation_mm": 0.0,
       "wind_max_ms": 1.0,
       "weather_code": 2,
@@ -175,45 +175,45 @@
     {
       "date": "2027-01-03",
       "temp_max": -19.1,
-      "temp_min": -24.3,
+      "temp_min": -24.5,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 1.0,
+      "wind_max_ms": 0.9,
       "weather_code": 45,
       "description": "Туман"
     },
     {
       "date": "2027-01-04",
-      "temp_max": -13.8,
-      "temp_min": -20.9,
+      "temp_max": -14.9,
+      "temp_min": -22.1,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 1.1,
+      "wind_max_ms": 1.2,
       "weather_code": 1,
       "description": "Преимущественно ясно"
     },
     {
       "date": "2027-01-05",
-      "temp_max": -3.2,
-      "temp_min": -17.8,
-      "precipitation_mm": 0.3,
-      "wind_max_ms": 1.8,
+      "temp_max": -4.4,
+      "temp_min": -19.2,
+      "precipitation_mm": 0.6,
+      "wind_max_ms": 1.1,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
     {
       "date": "2027-01-06",
-      "temp_max": -1.3,
-      "temp_min": -3.8,
-      "precipitation_mm": 0.8,
-      "wind_max_ms": 1.6,
-      "weather_code": 71,
-      "description": "Небольшой снег"
+      "temp_max": -3.4,
+      "temp_min": -4.5,
+      "precipitation_mm": 0.3,
+      "wind_max_ms": 1.1,
+      "weather_code": 45,
+      "description": "Туман"
     },
     {
       "date": "2027-01-07",
       "temp_max": -1.8,
-      "temp_min": -3.7,
+      "temp_min": -4.5,
       "precipitation_mm": 0.3,
-      "wind_max_ms": 1.0,
+      "wind_max_ms": 1.1,
       "weather_code": 45,
       "description": "Туман"
     },
@@ -227,5 +227,5 @@
       "description": "Пасмурно"
     }
   ],
-  "fetched_at": "2027-01-02T00:45:01.920245+00:00"
+  "fetched_at": "2027-01-02T07:47:05.530828+00:00"
 }
